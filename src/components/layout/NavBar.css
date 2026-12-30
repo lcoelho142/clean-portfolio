@@ -23,6 +23,12 @@
     display: none;
 }
 
+.sidebar-divider {
+    width: 100%;
+    border-top: var(--border-thin);
+    margin: 10px 0;
+}
+
 .navbar-container {
     background-color: var(--bg-color);
     width: 125px;
@@ -84,11 +90,6 @@
     font-weight: 700;
 }
 
-a {
-    text-decoration: none;
-    color: var(--text-main);
-}
-
 .nav-icon {
     color: var(--accent);
 }
@@ -101,10 +102,6 @@ a {
 .nav-icon:active {
     color: var(--accent);
     transition: var(--color-fade);
-}
-
-p {
-    text-align: center;
 }
 
 .back-button-container {
